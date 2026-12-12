@@ -1,6 +1,7 @@
 # 🚙 SSM DRMGL Sample GDB-C 
 
-<img width="360" height="200" alt="ezgif-53b295e254941383" src="https://github.com/user-attachments/assets/00c0b493-be20-4a39-99b4-2983aa9fc0f1" />
+<img width="320" height="180" alt="ssm_drmgl_261206_320x15fps" src="https://github.com/user-attachments/assets/41d921db-ee36-45b5-b092-1d0d56b1d3ea" />
+
 
 [日本語セクションはこちら](#日本語)
 
