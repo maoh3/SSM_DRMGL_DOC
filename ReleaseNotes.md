@@ -2,7 +2,7 @@
 
 [日本語セクションはこちら](#日本語)
 
-https://github.com/maoh3/SSM_DRMGL_DOC/blob/main/ReleaseNotes.md
+https://github.com/maoh3/SSM_DRMGL_DOC/releases
 
 ---
 
@@ -25,7 +25,7 @@ https://github.com/maoh3/SSM_DRMGL_DOC/blob/main/ReleaseNotes.md
 
 # 🇯🇵 日本語版 Release Notes
 
-https://github.com/maoh3/SSM_DRMGL_DOC/blob/main/ReleaseNotes.md
+https://github.com/maoh3/SSM_DRMGL_DOC/releases
 
 
 ---
